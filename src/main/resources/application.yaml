@@ -17,3 +17,6 @@ spring:
     properties:
       hibernate:
         dialect: org.hibernate.dialect.PostgreSQLDialect
+
+
+secret: tMnb6BSc$hZH4DM9QZ&wxaA9YwbxA8Th
